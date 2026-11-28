@@ -2,7 +2,7 @@
 title: Is the Milky Way Flapping Its Wings? What Gaia Shows
 slug: milky-way-flapping-wings
 date: 2026-11-28
-draft: true
+draft: false
 description: Is the Milky Way flapping like a butterfly? See what's real about
   its 600 km/s speed, warped disk and giant wave, and what viral videos get
   wrong.
