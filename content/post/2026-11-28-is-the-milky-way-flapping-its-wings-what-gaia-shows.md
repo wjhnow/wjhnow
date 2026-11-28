@@ -17,4 +17,15 @@ tags:
   - Space Science
 categories:
   - Space
+sources:
+  - name: "ESA: Milky Way’s warp caused by galactic collision, Gaia suggests (2020)"
+    url: https://www.esa.int/Science_Exploration/Space_Science/Gaia/Milky_Way_s_warp_caused_by_galactic_collision_Gaia_suggests
+  - name: Cybernews, AI Trustworthiness Ranking 2026
+    url: https://www.nature.com/articles/s41550-024-02309-5
+  - name: "ApJ: Cepheid warp analysis (2025)"
+    url: https://iopscience.iop.org/article/10.3847/1538-4357/adee1b
+  - name: "ESA / ScienceDaily: Giant wave in the disk (2025)"
+    url: https://www.sciencedaily.com/releases/2025/10/251021083650.htm
+  - name: "IWA: Andromeda merger odds 50-50 (2025)"
+    url: https://www.uwa.edu.au/news/article/2025/june/astronomers-thought-the-milky-way-was-doomed-to-crash-into-andromeda
 ---
