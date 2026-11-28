@@ -6,6 +6,7 @@ draft: true
 description: Is the Milky Way flapping like a butterfly? See what's real about
   its 600 km/s speed, warped disk and giant wave, and what viral videos get
   wrong.
+image: /img/milky-way-galaxy-warped-disk-illustration.jpeg
 image_alt: Illustration of a warped spiral galaxy with one edge curving up, the
   other down, and a ripple in its outer disk
 author: Mr. JH
