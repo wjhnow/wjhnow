@@ -18,5 +18,6 @@ tags:
 categories:
   - Space
 sources:
-  - {}
+  - name: "ESA: Milky Way’s warp caused by galactic collision, Gaia suggests (2020)"
+    url: https://www.esa.int/Science_Exploration/Space_Science/Gaia/Milky_Way_s_warp_caused_by_galactic_collision_Gaia_suggests
 ---
