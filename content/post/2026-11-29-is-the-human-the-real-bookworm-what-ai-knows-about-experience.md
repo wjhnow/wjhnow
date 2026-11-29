@@ -29,9 +29,6 @@ sources:
 ---
 ## Is the Human the Real Bookworm? What AI Knows About Experience
 
-**SEO Title:** Is the Human the Real Bookworm? What AI Knows About Experience
-**Meta Description:** AI may not feel, but maybe feeling isn't required for real understanding. From Mary's Room to the doctor analogy, what AI knows about experience.
-**Keywords:** AI consciousness, does AI feel, Mary's Room, AI vs human experience, AI knows red without seeing it, borrowed knowledge
 
 ### Intro — Feeling, Reframed
 
