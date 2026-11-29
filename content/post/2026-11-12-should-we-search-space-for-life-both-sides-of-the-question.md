@@ -3,9 +3,9 @@ title: Should We Search Space for Life? Both Sides of the Question
 slug: window-we-look-through
 date: 2026-11-12
 draft: false
-description: Why search space for life when we can't see everything around us?
-  Two honest answers — leave other worlds alone, or go look — and where they
-  meet
+description: Our eyes see only a thin slice of reality. From blind spots to dark
+  matter to hidden dimensions, why science searches space for life — and where
+  the line on harm should be drawn.
 image: /img/window-we-look-through.jpeg
 image_alt: A person looking through a small basement window at stars and a
   distant planet, with a thin sheet of paper seen edge-on turning into a line
